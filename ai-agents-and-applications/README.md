@@ -33,12 +33,13 @@ uv run jupyter notebook ch01/01-langchain_examples.ipynb
 | `ch02` | Prompt examples | Notebook |
 | `ch03` | Summarization | Notebook |
 | `ch04` | Research summarization engine | Scripts, see [ch04/README.md](ch04/README.md) |
+| `ch05` | Research agents with LangGraph | Script, see [ch05/README.md](ch05/README.md) |
 
 ## Adding a new chapter
 
 ```bash
-uv init --bare ch05
-cd ch05
+uv init --bare ch06
+cd ch06
 uv add <package>   # e.g. uv add langchain==1.0.3
 ```
 
